@@ -63,7 +63,7 @@ Suggestion ranking for corrections
 Replacement of incorrect tokens
 ▶️ Installation & Setup
 1. Clone the Repository
-git clone https://github.com/your-username/grammar-spell-checker.git
+git clone https://github.com/DSrana2255/Grammar-and-spell-checker-NLP-Project
 cd grammar-spell-checker
 2. Create Virtual Environment
 python -m venv venv
